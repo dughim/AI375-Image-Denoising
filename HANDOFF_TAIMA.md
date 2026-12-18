@@ -18,14 +18,11 @@ The fixed methods are a 3×3 mean filter, a 3×3 Gaussian filter with sigma 1, a
 ## 2. Current project structure
 
 ```text
-Dip/
+AI375-Image-Denoising-main/
 ├── RUN_PROJECT.m
 ├── dataset/                              # Original source datasets; read-only
 │   ├── ChestXRay2017/
 │   │   └── chest_xray/
-│   │       ├── train/
-│   │       │   ├── NORMAL/
-│   │       │   └── PNEUMONIA/
 │   │       └── test/
 │   │           ├── NORMAL/
 │   │           └── PNEUMONIA/
